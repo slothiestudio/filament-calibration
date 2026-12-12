@@ -1,11 +1,11 @@
 # Filament calibration checklist
 
-Template: copy this file to `filaments/<brand>-<type>-<color>.md` for each new filament, then tick boxes and fill in results as you go.
+Template: copy this file to `filaments/<brand>/<type>/<name>/README.md` for each new filament (e.g. `filaments/esun/pla/matte-black/`), then tick boxes and fill in results as you go.
 
 **Printer:** Bambu Lab X2D, 0.4 nozzle · **Slicer:** Bambu Studio
 
 - **New filament type or brand:** do every step. That's about 2–3 h of printing and 50–75 g of filament.
-- **New color of a known filament:** do step 0, step 4 and the flow check in step 3. That's about 15 min and under 5 g.
+- **New color of a known filament:** do step 0, a quick flow check (step 2) and pressure advance (step 3). That's about 15 min and under 5 g.
 
 ---
 
@@ -64,7 +64,7 @@ Template: copy this file to `filaments/<brand>-<type>-<color>.md` for each new f
 
 - [ ] Final values entered in the preset and saved (it syncs to the Bambu account)
 - [ ] Test presets deleted
-- [ ] Preset exported to `presets/` in this repo
+- [ ] Preset `.json` exported to the filament's folder in this repo
 - [ ] Shared with other printer users (File → Import → Import Configs)
 - [ ] Notes written below
 

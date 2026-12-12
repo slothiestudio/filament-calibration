@@ -1,7 +1,7 @@
 # eSUN PETG Matte – Almond Yellow
 
 **Printer:** Bambu Lab X2D, 0.4 nozzle · **Slicer:** Bambu Studio
-**Preset:** [`eSUN PETG Matte Almond Yellow @BBL X2D 0.4 nozzle`](../presets/eSUN%20PETG%20Matte%20Almond%20Yellow%20@BBL%20X2D%200.4%20nozzle.json)
+**Preset:** [`eSUN PETG Matte Almond Yellow @BBL X2D 0.4 nozzle`](eSUN%20PETG%20Matte%20Almond%20Yellow%20@BBL%20X2D%200.4%20nozzle.json)
 **Status:** 🟡 in progress
 
 ## Filament
@@ -57,7 +57,7 @@
 
 - [ ] Final values entered in the preset and saved
 - [x] Test presets deleted
-- [ ] Final preset exported to `presets/`
+- [ ] Final preset exported to this folder
 - [ ] Shared with other printer users
 
 ## Current settings
