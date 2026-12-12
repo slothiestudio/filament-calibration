@@ -24,7 +24,7 @@ filaments/
 
 | Filament | Status | Temp | Flow | K |
 |---|---|---|---|---|
-| [eSUN PETG Matte Almond Yellow](filaments/esun/petg/matte-almond-yellow/) | 🟡 in progress | — | 0.9405 | — |
+| [eSUN PETG Matte Almond Yellow](filaments/esun/petg/matte-almond-yellow/) | 🟡 in progress | 250 °C | 0.9405 | — |
 
 ## Adding a new filament
 

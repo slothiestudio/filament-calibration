@@ -17,13 +17,15 @@ Template: copy this file to `filaments/<brand>/<type>/<name>/README.md` for each
 | Type | |
 | Color / hex | |
 | Diameter | 1.75 mm |
+| Data sheet (TDS) link | |
 | Spool label temps (nozzle / bed) | |
 | Density (g/cm³) | |
 | Date started | |
 
 ## 0. Preparation
 
-- [ ] Dry the spool if needed (PETG 65 °C / 4–6 h, PLA 50 °C / 4 h, TPU and nylon always)
+- [ ] Find the manufacturer's data sheet (TDS) and copy its values into the preset
+- [ ] Dry the spool if needed (follow the data sheet; typically PETG 60–65 °C / 4–6 h, PLA 50 °C / 4 h, TPU and nylon always)
 - [ ] Create the preset from the closest base (e.g. *Generic PETG @BBL X2D 0.4 nozzle*)
 - [ ] Name it `<Brand> <Type> <Color> @BBL X2D 0.4 nozzle`
 - [ ] Enter the vendor, type, density and the temps from the label
